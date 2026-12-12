@@ -1,0 +1,662 @@
+{
+  "c2_domains": [
+    {
+      "p": "api.telegram.org",
+      "why": "Telegram Bot API - main exfil channel of most stealers",
+      "sev": "high"
+    },
+    {
+      "p": "discord.com/api/webhooks",
+      "why": "Discord webhook - stealer log exfil",
+      "sev": "high"
+    },
+    {
+      "p": "discordapp.com",
+      "why": "Discord API/CDN - used for exfil and payload hosting",
+      "sev": "medium"
+    },
+    {
+      "p": "cdn.discordapp.com",
+      "why": "Discord CDN - frequent payload host",
+      "sev": "medium"
+    },
+    {
+      "p": "ngrok.io",
+      "why": "ngrok tunnel - typical RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "ngrok-free.app",
+      "why": "ngrok tunnel - typical RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "ngrok.app",
+      "why": "ngrok tunnel - typical RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "trycloudflare.com",
+      "why": "Cloudflare quick tunnel - RAT/stealer C2",
+      "sev": "high"
+    },
+    {
+      "p": "duckdns.org",
+      "why": "free dynamic DNS - very common RAT C2 (AsyncRAT, njRAT, Remcos)",
+      "sev": "high"
+    },
+    {
+      "p": "ddns.net",
+      "why": "No-IP dynamic DNS - common RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "hopto.org",
+      "why": "No-IP dynamic DNS - common RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "zapto.org",
+      "why": "No-IP dynamic DNS - common RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "sytes.net",
+      "why": "No-IP dynamic DNS - common RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "serveo.net",
+      "why": "SSH tunnel service - C2",
+      "sev": "high"
+    },
+    {
+      "p": "portmap.io",
+      "why": "port forwarding service - RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "portmap.host",
+      "why": "port forwarding service - RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "playit.gg",
+      "why": "tunnel service - RAT C2",
+      "sev": "medium"
+    },
+    {
+      "p": "bore.pub",
+      "why": "tunnel service - RAT C2",
+      "sev": "high"
+    },
+    {
+      "p": "pastebin.com",
+      "why": "Pastebin - dead-drop C2 config",
+      "sev": "medium"
+    },
+    {
+      "p": "paste.ee",
+      "why": "paste service - dead-drop C2 config",
+      "sev": "medium"
+    },
+    {
+      "p": "rentry.co",
+      "why": "paste service - dead-drop C2 config",
+      "sev": "medium"
+    },
+    {
+      "p": "gofile.io",
+      "why": "file host - stealer log upload",
+      "sev": "high"
+    },
+    {
+      "p": "transfer.sh",
+      "why": "file host - stealer log upload",
+      "sev": "high"
+    },
+    {
+      "p": "anonfiles.com",
+      "why": "file host - stealer log upload",
+      "sev": "high"
+    },
+    {
+      "p": "file.io",
+      "why": "file host - stealer log upload",
+      "sev": "medium"
+    },
+    {
+      "p": "catbox.moe",
+      "why": "file host - payload/log upload",
+      "sev": "medium"
+    },
+    {
+      "p": "pixeldrain.com",
+      "why": "file host - payload/log upload",
+      "sev": "medium"
+    },
+    {
+      "p": "temp.sh",
+      "why": "file host - log upload",
+      "sev": "high"
+    },
+    {
+      "p": "bashupload.com",
+      "why": "file host - log upload",
+      "sev": "high"
+    },
+    {
+      "p": "ip-api.com",
+      "why": "IP geolocation - stealers fingerprint the victim",
+      "sev": "medium"
+    },
+    {
+      "p": "ipinfo.io",
+      "why": "IP geolocation - stealers fingerprint the victim",
+      "sev": "low"
+    },
+    {
+      "p": "api.ipify.org",
+      "why": "public IP lookup - stealer recon",
+      "sev": "low"
+    },
+    {
+      "p": "icanhazip.com",
+      "why": "public IP lookup - stealer recon",
+      "sev": "low"
+    },
+    {
+      "p": "checkip.dyndns.org",
+      "why": "public IP lookup - stealer recon (AgentTesla, Snake)",
+      "sev": "medium"
+    },
+    {
+      "p": "ipwho.is",
+      "why": "IP geolocation - stealer recon",
+      "sev": "medium"
+    },
+    {
+      "p": "geoplugin.net",
+      "why": "IP geolocation - stealer recon",
+      "sev": "medium"
+    },
+    {
+      "p": "steamcommunity.com/profiles",
+      "why": "Steam profile dead-drop C2 (Vidar, Lumma)",
+      "sev": "medium"
+    },
+    {
+      "p": "t.me",
+      "why": "Telegram channel dead-drop C2 (Vidar)",
+      "sev": "low"
+    },
+    {
+      "p": "workers.dev",
+      "why": "Cloudflare Workers - free serverless backend, common stealer upload endpoint",
+      "sev": "low"
+    },
+    {
+      "p": "pages.dev",
+      "why": "Cloudflare Pages - free hosting used by stealer panels",
+      "sev": "low"
+    },
+    {
+      "p": "mail.activa.id",
+      "why": "payload host of MicroSIP sip.ini dropper (ActivaSyncSvc.exe)",
+      "sev": "high"
+    },
+    {
+      "p": "sip.suii.us",
+      "why": "SIP server used in MicroSIP sip.ini dropper campaign",
+      "sev": "high"
+    }
+  ],
+  "allowed_net_procs": [
+    "chrome.exe",
+    "msedge.exe",
+    "firefox.exe",
+    "opera.exe",
+    "brave.exe",
+    "browser.exe",
+    "vivaldi.exe",
+    "yandex.exe",
+    "telegram.exe",
+    "ayugram.exe",
+    "discord.exe",
+    "discordptb.exe",
+    "discordcanary.exe",
+    "steam.exe",
+    "steamwebhelper.exe",
+    "msedgewebview2.exe",
+    "svchost.exe",
+    "searchapp.exe",
+    "searchhost.exe",
+    "onedrive.exe",
+    "explorer.exe",
+    "msmpeng.exe",
+    "smartscreen.exe",
+    "code.exe",
+    "slack.exe",
+    "teams.exe",
+    "ms-teams.exe",
+    "spotify.exe",
+    "lsass.exe",
+    "system"
+  ],
+  "rat_ports": [
+    1177,
+    1604,
+    2404,
+    3360,
+    4444,
+    4445,
+    4782,
+    5050,
+    5552,
+    5555,
+    6606,
+    6666,
+    7000,
+    7707,
+    7777,
+    8808,
+    8848,
+    9000,
+    1337,
+    31337,
+    55555,
+    6000,
+    4449,
+    7771,
+    1999,
+    3232,
+    8899
+  ],
+  "system_names": [
+    "svchost.exe",
+    "csrss.exe",
+    "lsass.exe",
+    "winlogon.exe",
+    "services.exe",
+    "smss.exe",
+    "wininit.exe",
+    "explorer.exe",
+    "dllhost.exe",
+    "conhost.exe",
+    "taskhostw.exe",
+    "runtimebroker.exe",
+    "spoolsv.exe",
+    "ctfmon.exe",
+    "sihost.exe",
+    "fontdrvhost.exe",
+    "dwm.exe",
+    "audiodg.exe",
+    "wmiprvse.exe",
+    "searchindexer.exe",
+    "lsm.exe",
+    "taskmgr.exe",
+    "regsvr32.exe",
+    "rundll32.exe",
+    "cmd.exe",
+    "powershell.exe",
+    "mshta.exe",
+    "wscript.exe"
+  ],
+  "hollow_targets": [
+    "regasm.exe",
+    "regsvcs.exe",
+    "msbuild.exe",
+    "applaunch.exe",
+    "installutil.exe",
+    "vbc.exe",
+    "aspnet_compiler.exe",
+    "caspol.exe",
+    "addinprocess.exe",
+    "addinprocess32.exe",
+    "jsc.exe",
+    "cvtres.exe",
+    "ilasm.exe",
+    "aspnet_regbrowsers.exe",
+    "aspnet_wp.exe",
+    "csc.exe",
+    "presentationhost.exe",
+    "dfsvc.exe",
+    "mshta.exe",
+    "wscript.exe",
+    "cscript.exe",
+    "powershell.exe",
+    "pwsh.exe",
+    "rundll32.exe",
+    "regsvr32.exe",
+    "python.exe",
+    "pythonw.exe",
+    "node.exe",
+    "java.exe",
+    "javaw.exe",
+    "autoit3.exe",
+    "autohotkey.exe",
+    "wmic.exe",
+    "certutil.exe",
+    "bitsadmin.exe",
+    "curl.exe"
+  ],
+  "malware_names": [
+    "redline",
+    "lumma",
+    "lummac",
+    "vidar",
+    "raccoon",
+    "stealc",
+    "metastealer",
+    "risepro",
+    "rhadamanthys",
+    "agenttesla",
+    "snakekeylogger",
+    "formbook",
+    "xloader",
+    "asyncrat",
+    "njrat",
+    "quasar",
+    "darkcrystal",
+    "xworm",
+    "remcos",
+    "nanocore",
+    "netwire",
+    "warzone",
+    "venomrat",
+    "blackshades",
+    "orcus",
+    "bitrat",
+    "amadey",
+    "smokeloader",
+    "privateloader",
+    "phemedrone",
+    "blankgrabber",
+    "empyrean",
+    "luna grabber",
+    "pysilon",
+    "umbral",
+    "skuld",
+    "prysmax",
+    "exela",
+    "doenerium",
+    "stealerium",
+    "44caliber",
+    "mars stealer",
+    "arkei",
+    "azorult",
+    "lokibot",
+    "kpot",
+    "oski",
+    "ficker",
+    "whitesnake",
+    "meduza",
+    "darkgate",
+    "acr stealer",
+    "dcrat",
+    "activasyncsvc"
+  ],
+  "sig_categories": {
+    "telegram": [
+      "\\tdata\\",
+      "key_datas",
+      "D877F783D5D3EF8C",
+      "Telegram Desktop\\tdata",
+      "AyuGram Desktop\\tdata",
+      "Kotatogram",
+      "tdata/"
+    ],
+    "browser_creds": [
+      "Login Data",
+      "Local State",
+      "encrypted_key",
+      "logins.json",
+      "key4.db",
+      "password_value",
+      "app_bound_encrypted_key",
+      "SELECT origin_url, username_value",
+      "FROM logins",
+      "FROM cookies",
+      "FROM moz_cookies"
+    ],
+    "crypto_wallets": [
+      "exodus.wallet",
+      "wallet.dat",
+      "Electrum\\wallets",
+      "Atomic\\Local Storage",
+      "nkbihfbeogaeaoehlefnkodbefgpgknn",
+      "bfnaelmomeimhlpmgjnjophhpkkoljpa",
+      "ibnejdfjmmkpcnlpebklmnkoeoihofec",
+      "fhbohimaelbohpjbbldcngcnapndodjp",
+      "hnfanknocfeofbddgcijnmhnfnkdnaad",
+      "Coinomi\\wallets",
+      "Guarda\\Local Storage",
+      "com.liberty.jaxx",
+      "Ethereum\\keystore",
+      "seed.seco",
+      "Exodus\\exodus.wallet"
+    ],
+    "exfil": [
+      "api.telegram.org",
+      "/sendDocument",
+      "discord.com/api/webhooks",
+      "discordapp.com/api/webhooks",
+      "gofile.io",
+      "transfer.sh",
+      "anonfiles",
+      "pastebin.com/raw",
+      "ngrok",
+      "trycloudflare",
+      "workers.dev",
+      "pages.dev"
+    ],
+    "discord_tokens": [
+      "dQw4w9WgXcQ",
+      "Local Storage\\leveldb",
+      "discord\\Local Storage",
+      "discordcanary",
+      "discordptb",
+      "Lightcord",
+      "/api/v9/users/@me"
+    ],
+    "recon": [
+      "ip-api.com",
+      "api.ipify.org",
+      "checkip.dyndns.org",
+      "SELECT * FROM AntiVirusProduct",
+      "UserInformation.txt",
+      "Passwords.txt",
+      "Autofills"
+    ],
+    "anti_analysis": [
+      "SbieDll.dll",
+      "VBoxService",
+      "vmtoolsd",
+      "wine_get_unix_file_name",
+      "cuckoomon"
+    ],
+    "gaming_sessions": [
+      "loginusers.vdf",
+      "ssfn",
+      "config.vdf",
+      "Minecraft\\launcher_accounts",
+      "Roblox",
+      ".ROBLOSECURITY",
+      "Epic Games\\EpicGamesLauncher"
+    ],
+    "rat_features": [
+      "AsyncRAT",
+      "Quasar.Client",
+      "njRAT",
+      "DcRat",
+      "XWorm",
+      "HVNC",
+      "Remcos",
+      "Anti_Process",
+      "Plugin\\Plugin"
+    ]
+  },
+  "stealer_log_markers": [
+    "passwords.txt",
+    "all passwords.txt",
+    "autofills",
+    "autofill",
+    "cookies",
+    "information.txt",
+    "userinformation.txt",
+    "system.txt",
+    "systeminfo.txt",
+    "processlist.txt",
+    "processes.txt",
+    "installedsoftware.txt",
+    "installed_software.txt",
+    "screenshot.jpg",
+    "screenshot.png",
+    "screen.png",
+    "screen.jpg",
+    "wallets",
+    "browsers",
+    "discord tokens.txt",
+    "tokens.txt",
+    "creditcards",
+    "cc",
+    "history",
+    "downloads",
+    "filegrabber",
+    "grabber",
+    "steam",
+    "telegram",
+    "domain detects.txt",
+    "importantautofills.txt",
+    "brute.txt",
+    "hwid.txt",
+    "ip.txt",
+    "dc.txt"
+  ],
+  "download_hosts": [
+    "cdn.discordapp.com",
+    "media.discordapp.net",
+    "mediafire.com",
+    "mega.nz",
+    "mega.co.nz",
+    "dropbox.com",
+    "dropboxusercontent.com",
+    "gofile.io",
+    "anonfiles",
+    "transfer.sh",
+    "pixeldrain.com",
+    "catbox.moe",
+    "sendspace.com",
+    "4shared.com",
+    "yadi.sk",
+    "disk.yandex",
+    "drive.google.com",
+    "bitbucket.org",
+    "raw.githubusercontent.com",
+    "github.com",
+    "gitlab.com",
+    "file.io",
+    "tmpfiles.org",
+    "uploadhaven",
+    "krakenfiles",
+    "solidfiles",
+    "zippyshare",
+    "workupload",
+    "qiwi.gg",
+    "t.me"
+  ],
+  "lure_names": [
+    "crack",
+    "cheat",
+    "keygen",
+    "activator",
+    "loader",
+    "injector",
+    "spoofer",
+    "hack",
+    "kms",
+    "free",
+    "setup_x64",
+    "aimbot",
+    "unlocker",
+    "patch",
+    "launcher",
+    "executor",
+    "bypass"
+  ],
+  "cmdline_bad": [
+    "-enc ",
+    "-encodedcommand",
+    "frombase64string",
+    "downloadstring",
+    "downloadfile",
+    "invoke-webrequest",
+    "invoke-expression",
+    "-w hidden",
+    "-windowstyle hidden",
+    "mshta http",
+    "mshta vbscript",
+    "javascript:",
+    "certutil -urlcache",
+    "certutil.exe -urlcache",
+    "bitsadmin /transfer",
+    "regsvr32 /s /n /u /i:http",
+    "rundll32 javascript",
+    "start-bitstransfer",
+    "add-mppreference",
+    "set-mppreference",
+    "-exclusionpath",
+    "net.webclient",
+    "reflection.assembly",
+    "[system.reflection",
+    "curl http",
+    "wget http",
+    "\\appdata\\local\\temp\\",
+    "schtasks /create",
+    "reg add hkcu\\software\\microsoft\\windows\\currentversion\\run",
+    "| iex",
+    "iex(",
+    "iex (",
+    "iwr http",
+    "-ep bypass",
+    "-exec bypass",
+    "-executionpolicy bypass"
+  ],
+  "script_exts": [
+    "ps1",
+    "vbs",
+    "vbe",
+    "js",
+    "jse",
+    "wsf",
+    "hta",
+    "bat",
+    "cmd",
+    "lnk"
+  ],
+  "exe_exts": [
+    "exe",
+    "scr",
+    "com",
+    "pif",
+    "dll",
+    "cpl"
+  ],
+  "archive_exts": [
+    "zip",
+    "rar",
+    "7z"
+  ],
+  "decoy": {
+    "kd": "key_datas",
+    "tg": "D877F783D5D3EF8C",
+    "ls": "Local State",
+    "ld": "Login Data",
+    "ek": "encrypted_key",
+    "ew": "exodus.wallet",
+    "ss": "seed.seco",
+    "mm": "nkbihfbeogaeaoehlefnkodbefgpgknn",
+    "sql_logins": "CREATE TABLE logins (origin_url VARCHAR NOT NULL, action_url VARCHAR, username_element VARCHAR, username_value VARCHAR, password_element VARCHAR, password_value BLOB, submit_element VARCHAR, signon_realm VARCHAR NOT NULL, date_created INTEGER NOT NULL, blacklisted_by_user INTEGER NOT NULL, scheme INTEGER NOT NULL, times_used INTEGER, date_last_used INTEGER NOT NULL DEFAULT 0, id INTEGER PRIMARY KEY AUTOINCREMENT); CREATE TABLE meta(key LONGVARCHAR NOT NULL UNIQUE PRIMARY KEY, value LONGVARCHAR); INSERT INTO meta VALUES('version','40');",
+    "sql_logins_ins": "INSERT INTO logins (origin_url, action_url, username_element, username_value, password_element, password_value, signon_realm, date_created, blacklisted_by_user, scheme, times_used, date_last_used) VALUES (?1, ?1, 'email', ?2, 'password', ?3, ?1, 13340000000000000, 0, 0, 3, 13350000000000000)"
+  }
+}
